@@ -1,0 +1,81 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main quiz area */
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Individual question cards */
+.question {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+/* Question headings */
+.question h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+/* Answer choices */
+.question label {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.question label:hover {
+    background-color: #dbeafe;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #2563eb;
+}
+
+/* Submit button */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Quiz results */
+#result {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
