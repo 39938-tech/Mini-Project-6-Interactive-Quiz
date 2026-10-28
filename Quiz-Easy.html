@@ -17,130 +17,43 @@
             <a href="Home.html">Home</a>
         </nav>
     </header>
-
+    
     <main>
         <form id="quizForm-Easy">
 
-            <!-- Question 1 -->
-            <section class="question">
-                <h2>1. How do you craft a diamond sword?</h2>
+            <section class="question" id="questionCard">
+                <h2 id="questionText">Question 1</h2>
 
-                <label>
-                    <input type="radio" name="q1" value="Two sticks + Two diamonds">
-                    Two sticks + Two diamonds
-                </label>
-
-                <label>
-                    <input type="radio" name="q1" value="One stick + One diamond">
-                    One stick + One diamond
-                </label>
-
-                <label>
-                    <input type="radio" name="q1" value="One stick + Two diamonds">
-                    One stick + Two diamonds
-                </label>
-
-                <label>
-                    <input type="radio" name="q1" value="Two sticks + One diamond">
-                    Two sticks + One diamond
-                </label>
+                <div id="answerChoices">
+                    <!-- JavaScript work -->
+                </div>
             </section>
 
-            <!-- Question 2 -->
-            <section class="question">
-                <h2>2. What is a normal Minecraft stack size?</h2>
+            <p id="feedback" aria-live="polite"></p>
 
-                <label>
-                    <input type="radio" name="q2" value="64">
-                    64
-                </label>
+            <button type="submit" id="submitButton">
+                Submit Answer
+            </button>
 
-                <label>
-                    <input type="radio" name="q2" value="16">
-                    16
-                </label>
-
-                <label>
-                    <input type="radio" name="q2" value="32">
-                    32
-                </label>
-
-                <label>
-                    <input type="radio" name="q2" value="48">
-                    48
-                </label>
-            </section>
-
-            <!-- Question 3 -->
-            <section class="question">
-                <h2>3. What is the final boss of Minecraft?</h2>
-
-                <label>
-                    <input type="radio" name="q3" value="The Elder Guardian">
-                    The Elder Guardian
-                </label>
-
-                <label>
-                    <input type="radio" name="q3" value="The Wither">
-                    The Wither
-                </label>
-
-                <label>
-                    <input type="radio" name="q3" value="The Warden">
-                    The Warden
-                </label>
-
-                <label>
-                    <input type="radio" name="q3" value="The Ender Dragon">
-                    The Ender Dragon
-                </label>
-            </section>
-
-            <!-- Question 4 -->
-            <section class="question">
-                <h2>4. What is the strongest material in Minecraft?</h2>
-
-                <label>
-                    <input type="radio" name="q4" value="Gold">
-                    Gold
-                </label>
-
-                <label>
-                    <input type="radio" name="q4" value="Netherite">
-                    Netherite
-                </label>
-
-                <label>
-                    <input type="radio" name="q4" value="Diamond">
-                    Diamond
-                </label>
-
-                <label>
-                    <input type="radio" name="q4" value="Iron">
-                    Iron
-                </label>
-            </section>
-
-            <!-- Question 5 -->
-            <section class="question">
-                <h2>5. Minecraft is the most sold game in the world.</h2>
-
-                <label>
-                    <input type="radio" name="q5" value="True">
-                    True
-                </label>
-
-                <label>
-                    <input type="radio" name="q5" value="False">
-                    False
-                </label>
-            </section>
-
-            <button type="submit">Submit Answers</button>
+            <button type="button" id="nextButton" hidden>
+                Next Question
+            </button>
 
         </form>
 
-        <p id="result" aria-live="polite"></p>
+        
+        <section id="finalResults" hidden>
+            <p id="result" aria-live="polite"></p>
+
+            <button type="button" id="restartButton">
+                Restart Quiz
+            </button>
+
+            <a href="Home.html" class="home-button">
+                Home
+            </a>
+        </section>
+
     </main>
 
     <script src="Quiz-Easy.js"></script>

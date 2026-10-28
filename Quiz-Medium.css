@@ -1,0 +1,148 @@
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background-color: #E8D8A8;
+    color: #424242;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #5D9B35;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #79553A
+}
+
+header nav a {
+    color: white;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.question {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+.question h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.question label {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.question label:hover {
+    background-color: #dbeafe;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    margin: 5px 5px 5px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+#feedback {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#feedback.correct {
+    color: #15803d;
+}
+
+#feedback.incorrect {
+    color: #b91c1c;
+}
+
+#finalResults {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+}
+
+#result {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+footer {
+    background-color: #79553A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #B8E986;
+    text-decoration: none;
+}
+
+.question-image {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin: 15px auto 20px;
+    border-radius: 8px;
+}
+
+.home-button {
+    display: inline-block;
+    background-color: #3f7d20;
+    color: white;
+    padding: 12px 24px;
+    margin: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.home-button:hover {
+    background-color: #2d5a17;
+}

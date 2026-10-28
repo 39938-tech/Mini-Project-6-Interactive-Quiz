@@ -1,4 +1,3 @@
-
 html {
     scroll-behavior: smooth;
 }
@@ -29,6 +28,10 @@ header h1 {
 header p {
     font-style: italic;
     margin: 5px 0 15px;
+}
+
+h2 {
+    text-align: center;
 }
 
 footer {

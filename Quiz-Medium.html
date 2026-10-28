@@ -3,9 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minecraft: Java Edition Quiz - Hard</title>
+    <title>Minecraft: Java Edition Quiz - Medium</title>
+
+    <link rel="icon" type="image/png" href="images/minecraft_favicon.ico">
+    <link rel="stylesheet" href="Quiz-Medium.css">
 </head>
 <body>
+    <header id="top">
+        <h1>Minecraft: Java Edition Quiz - Medium</h1>
+        <p>Test your knowledge! Ten questions coming your way!</p>
+
+        <nav>
+            <a href="Home.html">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <form id="quizForm-Medium">
+
+            <section class="question" id="questionCard">
+                <h2 id="questionText">Question 1</h2>
+
+                <div id="answerChoices">
+                    <!-- JavaScript work -->
+                </div>
+            </section>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button type="submit" id="submitButton">
+                Submit Answer
+            </button>
+
+            <button type="button" id="nextButton" hidden>
+                Next Question
+            </button>
+
+        </form>
+
+        
+        <section id="finalResults" hidden>
+            <p id="result" aria-live="polite"></p>
+
+            <button type="button" id="restartButton">
+                Restart Quiz
+            </button>
+
+            <a href="Home.html" class="home-button">
+                Home
+            </a>
+        </section>
+
+    </main>
+
+    <script src="Quiz-Medium.js"></script>
+
+    <footer>
+        <p>&copy; 2026 Minecraft: Java Edition Quiz. All rights reserved.</p>
+        <p><a href="Quiz-Medium.html">Back To Top</p>
+    </footer>
     
 </body>
 </html>
