@@ -37,37 +37,37 @@ const questions = [
     },
     {
         question: "5. What is the main ingredient to brew a strength potion?",
-        image: "images/XXX.png",
+        image: "images/Strength.png",
         choices: ["Golden Carrot", "Ghast Tear", "Pufferfish", "Blaze Powder"],
         answer: "Blaze Powder"
     },
     {
         question: "6. What is the strongest weapon?",
-        image: "images/XXX.png",
+        image: "images/Weapons.png",
         choices: ["The Mace", "Netherite Sword", "A Stick", "A Netherite Spear"],
         answer: "A Netherite Spear"
     },
     {
         question: "7. Where is the only place to find the Elytra?",
-        image: "images/XXX.png",
+        image: "images/Elytra.jpg",
         choices: ["A Bastion", "An Ancient City", "End City Ship", "The Trial Chambers"],
         answer: "End City Ship"
     },
     {
         question: "8. When near a Ocean Monument, what effect is given to you?",
-        image: "images/XXX.png",
+        image: "images/Ocean_Monument.jpg",
         choices: ["Strength", "Mining Fatigue", "Water Breathing", "Dolphin's Grace"],
         answer: "Mining Fatigue"
     },
     {
         question: "9. How much hunger points does a steak restore?",
-        image: "images/XXX.png",
+        image: "images/Steak.jpg",
         choices: ["8", "4", "10", "12"],
         answer: "8"
     },
     {
         question: "10. How many main structures can be found in the Nether?",
-        image: "images/XXX.png",
+        image: "images/Nether.jpg",
         choices: ["5", "3", "4", "2"],
         answer: "4"
     },

@@ -13,19 +13,19 @@ const restartButton = document.getElementById("restartButton");
 const questions = [
     {
         question: "1. What measurement is a minecraft block in?",
-        image: "images/XXXX.png",
+        image: "images/Grass_Measure.png",
         choices: ["Feet", "Yards", "Meters", "Cubic Feet"],
         answer: "Meters"
     },
     {
         question: "2. What is the exact height of Steve?",
-        image: "images/XXX.png",
+        image: "images/Steve_Measure.png",
         choices: ["1.9 m", "1.8 m", "2 m", "1.75 m"],
         answer: "1.8 m"
     },
     {
         question: "3. What is the name of the hidden advancement that unlocks after you apply every effect in the game to yourself?",
-        image: "images/XXX.png",
+        image: "images/Advancement.png",
         choices: ["A Furious Cocktail", "Zombie Doctor", "You Need A Mint", "How Did We Get Here?"],
         answer: "How Did We Get Here?"
     },
