@@ -31,73 +31,73 @@ const questions = [
     },
     {
         question: "4. How many crafting recipes include iron (Ingots, Nuggets, and Blocks) as a material?",
-        image: "images/XXX.png",
+        image: "images/iron.png",
         choices: ["38", "29", "41", "22"],
         answer: "38"
     },
     {
         question: "5. What is the fastest time to beat Minecraft RSG?",
-        image: "images/XXX.jpg",
+        image: "images/clock.png",
         choices: ["7:53", "6:39", "7:15", "6:50"],
         answer: "6:39"
     },
     {
         question: "6. What is the hack that cheaters use to bridge at abnormal speeds?",
-        image: "images/XXX.png",
+        image: "images/hacker.jpg",
         choices: ["Kill Aura", "Scaffolding", "Bee Hopping", "Safe Walk"],
         answer: "Scaffolding"
     },
     {
         question: "7. What is the most popular Minecraft server?",
-        image: "images/XXX.png",
+        image: "images/servers.png",
         choices: ["LifeBoat", "Hoplite", "Hypixel", "LifeSteal"],
         answer: "Hypixel"
     },
     {
         question: "8. What is the strongest pvp method before 1.21?",
-        image: "images/XXX.png",
+        image: "images/strong_weapons.png",
         choices: ["Crystals", "The Mace", "Sword Combos", "Axe Crits"],
         answer: "Crystals"
     },
     {
         question: "9. As of the 1.21 update, how many biomes are there in the Overworld",
-        image: "images/XXX.png",
+        image: "images/biomes.jpg",
         choices: ["34", "54", "41", "49"],
         answer: "54"
     },
     {
         question: "10. How many types of zombies are there?",
-        image: "images/XXX.png",
+        image: "images/zombies.png",
         choices: ["4", "10", "5", "7"],
         answer: "10"
     },
     {
         question: "11. What version was the last major update to the The End?",
-        image: "images/XXX.png",
+        image: "images/versions.jpg",
         choices: ["1.9", "1.8", "1.16", "1.12"],
         answer: "1.9"
     },
     {
         question: "12. How much did Notch sell Minecraft for?",
-        image: "images/XXX.png",
+        image: "images/notch.jpg",
         choices: ["50 Million", "15.5 Billion", "2.5 Billion", "750 Million"],
         answer: "2.5 Billion"
     },
     {
         question: "13. Minecraft build limit is Y = 310?",
-        image: "images/XXX.png",
+        image: "images/build_limit.jpg",
         choices: ["True", "False"],
         answer: "False"
     },
     {
         question: "14. In extreme mace pvp, what is the major tool used to pvp well?",
-        image: "images/XXX.png",
+        image: "images/mace_pvp.jpg",
         choices: ["Wind Charges", "Elytra", "Water Bucket", "Shield"],
         answer: "Elytra"
     },
     {
         question: "15. How far can you go on the X and Z axis in the Overworld?",
-        image: "images/XXX.png",
+        image: "images/world.jpg",
         choices: ["30 Million", "100 Thousand", "1 Million", "500 Thousand"],
         answer: "30 Million"
     }
